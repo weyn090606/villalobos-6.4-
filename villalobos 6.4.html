@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>SVG Text Art - Infinite Love</title>
+  <style>
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      min-height: 100vh;
+      display: grid;
+      place-items: center;
+      background: #f7f2ff;
+      font-family: Georgia, "Times New Roman", serif;
+    }
+    svg {
+      display: block;
+      width: min(900px, 100vw);
+      height: auto;
+      background: #f7f2ff;
+    }
+  </style>
+</head>
+<body>
+  <!-- SVG artwork canvas: 900 x 780 -->
+  <svg xmlns="http://www.w3.org/2000/svg"
+       width="900" height="780" viewBox="0 0 900 780"
+       role="img" aria-labelledby="title description">
+    <title id="title">Infinite Love - Poem and Infinity Symbol</title>
+    <desc id="description">An original poem arranged along an infinity-shaped path. The poem's words create the infinity symbol.</desc>
+
+    <defs>
+      <path id="infinityPath"
+        d="M450 390
+           C365 275 250 285 250 390
+           C250 495 365 505 450 390
+           C535 275 650 285 650 390
+           C650 495 535 505 450 390"/>
+      <linearGradient id="poemColor" x1="0%" y1="0%" x2="100%" y2="100%">
+        <stop offset="0%" stop-color="#8056c7"/>
+        <stop offset="50%" stop-color="#d66f9f"/>
+        <stop offset="100%" stop-color="#e5a33b"/>
+      </linearGradient>
+    </defs>
+
+    <!-- Poem text itself creates the infinity symbol -->
+    <text fill="url(#poemColor)"
+          font-family="Georgia, 'Times New Roman', serif"
+          font-size="18"
+          font-weight="bold"
+          letter-spacing="1.1">
+      <textPath href="#infinityPath" startOffset="0%">
+        LOVE HAS NO END • THROUGH EVERY NIGHT AND EVERY DAY • TWO HEARTS, ONE INFINITE WAY • LOVE HAS NO END • THROUGH EVERY NIGHT AND EVERY DAY • TWO HEARTS, ONE INFINITE WAY •
+      </textPath>
+    </text>
+  </svg>
+</body>
+</html>
